@@ -1,0 +1,45 @@
+{
+  "name": "mantine-crypto-address-input",
+  "version": "1.0.0",
+  "description": "Mantine-based multi-chain cryptocurrency address and memo/tag validation input supporting 70+ blockchain networks",
+  "license": "MIT",
+  "author": "VeerSwap",
+  "homepage": "https://veerswap.com/guides/wrong-network",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naonao7k7k-cloud/mantine-crypto-address-input.git"
+  },
+  "keywords": [
+    "mantine",
+    "mantine-extension",
+    "crypto",
+    "blockchain",
+    "address-validation",
+    "memo",
+    "react"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "multichain-memo-address-validator": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@mantine/core": ">=7.0.0",
+    "@mantine/hooks": ">=7.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}
